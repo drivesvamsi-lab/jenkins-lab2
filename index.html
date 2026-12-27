@@ -25,6 +25,9 @@ header p{color:var(--soft);max-width:46ch;margin-top:10px}
 @media (prefers-reduced-motion:reduce){.wire{animation:none}}
 ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
 li{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:6px 14px}
+.work{background:var(--card);border-left:5px solid var(--blue);padding:20px 24px;border-radius:6px}
+.work ol{display:block;margin:12px 0 0 20px}
+.work ol li{border:0;padding:2px 0;list-style:decimal;background:none}
 footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--soft)}
 </style>
 </head>
@@ -45,6 +48,19 @@ footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:v
   <div class="node">Jenkins<small>test, deploy</small></div><div class="wire"></div>
   <div class="node">Nginx<small>serve</small></div>
 </div>
+
+<h2>My work</h2>
+<article class="work">
+  <h3>Day 2: CI/CD pipeline for this website</h3>
+  <p><strong>Task given by Claude AI. I completed it on my AWS server using Nginx and Jenkins.</strong></p>
+  <p>I set up a pipeline that takes this page from GitHub to a server on AWS.</p>
+  <ol>
+    <li>Launched an EC2 instance with Amazon Linux</li>
+    <li>Installed Jenkins, Java, Git and Nginx</li>
+    <li>Wrote a Jenkinsfile with Test, Deploy and Verify stages</li>
+    <li>Connected GitHub to Jenkins with a webhook</li>
+  </ol>
+</article>
 
 <h2>Tools I work with and practise</h2>
 <ul>
