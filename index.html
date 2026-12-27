@@ -1,2 +1,62 @@
-<h1>Vamsi DevOps Lab - Version 1</h1>
-<h2>jelani erripuk 10AM payakaropeta</h2>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yelugondi Vamsi | DevOps portfolio</title>
+<style>
+:root{--bg:#eef3f8;--card:#fff;--ink:#14243b;--soft:#52647d;--blue:#1f5fd1;--green:#138257;--line:#cbd8e8;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1a2b;--card:#17263d;--ink:#e8f0fb;--soft:#a3b5ce;--blue:#6ea2ff;--green:#4fd19b;--line:#2c405f;color-scheme:dark}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+main{max-width:900px;margin:auto;padding:48px 20px}
+header{display:flex;gap:32px;align-items:center;flex-wrap:wrap}
+.photo{width:150px;height:190px;border:5px solid var(--card);outline:1px solid var(--line);background:var(--blue);color:#fff;display:grid;place-items:center;font-size:44px;position:relative;overflow:hidden}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.1}
+h2{font-size:1.35rem;margin:52px 0 16px}
+header p{color:var(--soft);max-width:46ch;margin-top:10px}
+.pipe{display:flex;align-items:center}
+.node{background:var(--card);border:2px solid var(--green);border-radius:12px;padding:14px 10px;text-align:center;min-width:92px;font-weight:600}
+.node small{display:block;color:var(--soft);font-weight:400}
+.wire{flex:1;height:4px;background:repeating-linear-gradient(90deg,var(--green) 0 10px,transparent 10px 18px);animation:flow .8s linear infinite}
+@keyframes flow{to{background-position:18px 0}}
+@media (max-width:560px){.pipe{flex-direction:column}.wire{flex:none;width:4px;height:26px;background:var(--green);animation:none}}
+@media (prefers-reduced-motion:reduce){.wire{animation:none}}
+ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px}
+li{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:6px 14px}
+footer{margin-top:52px;border-top:1px solid var(--line);padding-top:16px;color:var(--soft)}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="photo">YV<img src="photo.jpg" alt="Photo of Yelugondi Vamsi" onerror="this.remove()"></div>
+  <div>
+    <h1>Yelugondi Vamsi</h1>
+    <p>Windows Server and Azure administrator at Accenture, building my path in DevOps. Based in Hyderabad.</p>
+  </div>
+</header>
+
+<h2>How this page reached you</h2>
+<div class="pipe">
+  <div class="node">GitHub<small>push</small></div><div class="wire"></div>
+  <div class="node">Webhook<small>trigger</small></div><div class="wire"></div>
+  <div class="node">Jenkins<small>test, deploy</small></div><div class="wire"></div>
+  <div class="node">Nginx<small>serve</small></div>
+</div>
+
+<h2>Tools I work with and practise</h2>
+<ul>
+  <li>Windows Server</li><li>Azure</li><li>Linux</li><li>Git</li><li>Jenkins</li><li>Nginx</li><li>Docker</li><li>Terraform</li>
+</ul>
+
+<h2>Certifications and education</h2>
+<ul>
+  <li>AZ-104 Azure Administrator</li><li>AZ-900 Azure Fundamentals</li><li>BCA</li><li>MCA (pursuing)</li>
+</ul>
+
+<footer>Deployed automatically with my Jenkins pipeline.</footer>
+</main>
+</body>
+</html>
